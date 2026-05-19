@@ -1,0 +1,17 @@
+{
+    "name": "oreo/ws03-job-seeker",
+    "description": "Job seeker application",
+    "authors": [
+        {
+            "name": "Areown Dapne Venus",
+            "email": "areowndapnevenus1905@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Framework\\":
+            "Framework/",
+            "App\\": "App/"
+        }
+    }
+}
