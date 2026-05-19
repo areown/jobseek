@@ -30,20 +30,22 @@ use Framework\Session; ?>
                     <i class="fa-solid fa-list"></i>
                     <span>Jobs</span>
                 </a>
+                <!-- Bottom Section -->
+                <div class="sidebar-bottom">
 
-                <!-- User -->
-                <div class="sidebar-user">
-                    <i class="fa-solid fa-id-badge"></i>
-                    <span><?= Session::get('user')['name'] ?? 'User'; ?></span>
+                    <div class="sidebar-account">
+
+
+                        <!-- Logout -->
+                        <form method="POST" action="/auth/logout">
+                            <button type="submit" class="sidebar-link danger logout-btn">
+                                <span><?= Session::get('user')['name'] ?? 'User'; ?></span>
+                                <i class="fa-solid fa-right-from-bracket"></i>
+                            </button>
+                        </form>
+                    </div>
+
                 </div>
-
-                <!-- Logout -->
-                <form method="POST" action="/auth/logout">
-                    <button type="submit" class="sidebar-link danger">
-                        <i class="fa-solid fa-right-from-bracket"></i>
-                        <span>Logout</span>
-                    </button>
-                </form>
             <?php else: ?>
                 <a href="/auth/login" class="sidebar-link active">
                     <i class="fa-solid fa-sign-in-alt"></i>
